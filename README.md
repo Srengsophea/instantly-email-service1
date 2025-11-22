@@ -51,4 +51,4 @@ You can customize the domains available for temporary emails by modifying the `d
 ## Dependencies
 
 - Flask
-- Requests
+- Requests# instantly-email-service1
